@@ -4,7 +4,7 @@ title: >-
   subestaciones
 publishedAt: 2026-12-05
 category: regionales
-isFeatured: true
+isFeatured: false
 isBreaking: true
 author: 'ET / Prensa CORPOELEC Zulia '
 coverImage: >-
