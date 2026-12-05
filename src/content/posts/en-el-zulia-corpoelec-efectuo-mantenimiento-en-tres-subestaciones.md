@@ -1,14 +1,12 @@
 ---
-title: >-
-  ¡EN EL ZULIA! CORPOELEC inspeccionó y efectuó mantenimiento en tres
-  subestaciones
+title: ¡EN EL ZULIA! CORPOELEC efectuó mantenimiento en tres subestaciones
 publishedAt: 2026-12-05
 category: regionales
 isFeatured: false
 isBreaking: true
 author: 'ET / Prensa CORPOELEC Zulia '
 coverImage: >-
-  /images/posts/en-el-zulia-corpoelec-inspecciono-y-efectuo-mantenimiento-en-tres-subestaci/coverImage.jpg
+  /images/posts/en-el-zulia-corpoelec-efectuo-mantenimiento-en-tres-subestaciones/coverImage.jpg
 excerpt: >-
   Los trabajos de mantenimiento se llevaron a cabo en la Subestación Eléctrica
   Arreaga, donde se sustituyó el transformador de corriente (TC)
