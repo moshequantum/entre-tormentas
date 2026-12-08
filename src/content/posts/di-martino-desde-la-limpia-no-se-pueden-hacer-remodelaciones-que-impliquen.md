@@ -4,8 +4,8 @@ title: >-
   daños al patrimonio municipal"
 publishedAt: 2026-12-08
 category: regionales
-isFeatured: false
-isBreaking: true
+isFeatured: true
+isBreaking: false
 author: 'ET / Prensa Alcaldía de Maracaibo '
 coverImage: >-
   /images/posts/di-martino-desde-la-limpia-no-se-pueden-hacer-remodelaciones-que-impliquen/coverImage.jpg
