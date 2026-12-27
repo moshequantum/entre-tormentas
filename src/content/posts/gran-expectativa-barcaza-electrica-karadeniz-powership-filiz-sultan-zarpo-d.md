@@ -4,7 +4,7 @@ title: >-
   Curazao con destino al Zulia
 publishedAt: 2026-12-27
 category: regionales
-isFeatured: true
+isFeatured: false
 isBreaking: false
 author: 'ET / Nota de Prensa '
 coverImage: >-
@@ -15,7 +15,7 @@ excerpt: >-
   diciembre
 tags: []
 ---
-ENTRE TORMENTAS. La barcaza de generación eléctrica flotante Karadeniz Powership Filiz Sultan, con una capacidad de 75 megavatios (MW), zarpó este domingo 27 de diciembre de 2026 desde las aguas de Willemstad, en Curazao, con rumbo al estado Zulia, Venezuela, como parte de las acciones para reforzar y estabilizar el suministro de energía eléctrica en la región occidental del país.![](/images/posts/gran-expectativa-barcaza-electrica-karadeniz-powership-filiz-sultan-zarpo-d/IMG-20261227-WA0012.jpg)
+ENTRE TORMENTAS. La barcaza de generación eléctrica flotante Karadeniz Powership Filiz Sultan, con una capacidad de 80 megavatios (MW), zarpó este domingo 27 de diciembre de 2026 desde las aguas de Willemstad, en Curazao, con rumbo al estado Zulia, Venezuela, como parte de las acciones para reforzar y estabilizar el suministro de energía eléctrica en la región occidental del país.![](/images/posts/gran-expectativa-barcaza-electrica-karadeniz-powership-filiz-sultan-zarpo-d/IMG-20261227-WA0012.jpg)
 
 Asistida por varios remolcadores, la imponente embarcación —que luce en su casco las banderas de Turquía y Venezuela— atravesó el canal principal de la bahía de Santa Ana, pasando por debajo del emblemático puente Reina Juliana hacia mar abierto, según se constató en las imágenes aéreas tomadas con dron y en la transmisión en directo del zarpe.
 
